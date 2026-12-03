@@ -36,7 +36,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1920" height="1080" alt="Screenshot 2026-12-03 154740" src="https://github.com/user-attachments/assets/0172ae78-39f3-461d-b10d-9e986904d24b" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 154740" src="https://github.com/user-attachments/assets/0172ae78-39f3-461d-b10d-9e986904d24b" />
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-03 154755" src="https://github.com/user-attachments/assets/d3131fb6-9b0f-4687-9750-8f13a4469a44" />
 
  
